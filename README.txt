@@ -7,6 +7,7 @@ Sadržaj foldera:
 - icon-192.png i icon-512.png: ikonice iz tvoje slike
 
 Pokretanje: raspakuj sve fajlove u isti folder i otvori index.html.
-Podaci se čuvaju lokalno u pregledaču. Za instalaciju PWA i pouzdan offline rad aplikacija mora biti otvorena preko HTTPS adrese ili lokalnog servera; otvaranje direktno kao file:// ima ograničenja pregledača.
+Zaglavlje sa ikonicom ostaje pri vrhu dok skroluješ. Na početnom ekranu možeš uključiti karticu „Smena Jovane danas“. Budžet je organizovan kroz padajući izbor oblasti. Podaci se čuvaju lokalno u pregledaču. Za instalaciju PWA i pouzdan offline rad aplikacija mora biti otvorena preko HTTPS adrese ili lokalnog servera; otvaranje direktno kao file:// ima ograničenja pregledača.
 
 Reset svih podataka nalazi se u Podešavanjima. Zahteva prethodno uključen PIN aplikacije i briše sve podatke aplikacije sa ovog pregledača. Napravi rezervnu kopiju pre resetovanja ako želiš da sačuvaš podatke.
+
