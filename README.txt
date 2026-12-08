@@ -18,3 +18,7 @@ Dodatno:
 - Planirani trošak možeš da aktiviraš i pre planiranog datuma. Datum stvarnog troška ne može biti u budućnosti.
 - Dugme × briše plan uz potvrdu.
 - U pregledu računa se prikazuje posebna stavka „Rezervisano za planove“ sa ukupnim iznosom i brojem planova.
+
+Navike podržavaju datum početka praćenja; stare navike zadržavaju svoje zabeležene dane. Putovanja su pododeljak u tabu „Želje / Putovanja“ i podržavaju više putovanja, prevoz i vreme polaska/povratka, plan puta, planirane i realizovane troškove, spisak za poneti i beleške.
+
+U Podešavanjima možeš sakriti tabove. Za njihovo privremeno prikazivanje traži se PIN; povezane kartice i liste na početnom ekranu se takođe sakrivaju. Reset budžeta uvek otvara jasnu poruku; PIN je potreban za potvrdu, a ako nije podešen, dijalog nudi prečicu do podešavanja PIN-a.
