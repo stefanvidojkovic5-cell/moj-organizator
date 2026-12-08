@@ -25,3 +25,9 @@ U Podešavanjima možeš sakriti tabove. Za njihovo privremeno prikazivanje tra�
 
 
 Budžet sada nudi izbor stubičastog ili kružnog grafikona u pregledu kategorija. Odeljak „Pregled po datumima“ prikazuje mesečne prihode, troškove i razliku, grupisane po danima.
+
+Nova verzija:
+- Novi tab „Kladionica“ vodi evidenciju uplata i isplata, sa dnevnim i mesečnim filtrima, pregledom/netom, grafikonom i izmenom ili brisanjem zapisa.
+- U Podešavanjima taba Kladionica možeš podesiti dnevne/mesečne limite uplata i ciljeve isplate. Kada uplata dostigne ili pređe limit, aplikacija prikazuje upozorenje i preporuku za pauzu. Evidencija ne blokira uplatu u stvarnoj kladionici.
+- Tab Kladionica nije ponuđen za prikaz na početnom ekranu. Možeš ga dodatno sakriti kroz postojeće PIN podešavanje tabova.
+- U Budžetu je izbor kategorija za grafikon skupljen; dodirni „Izaberi kategorije za grafikon“ da otvoriš ili zatvoriš čekboksove.
