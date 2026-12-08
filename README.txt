@@ -31,3 +31,5 @@ Nova verzija:
 - U Podešavanjima taba Kladionica možeš podesiti dnevne/mesečne limite uplata i ciljeve isplate. Kada uplata dostigne ili pređe limit, aplikacija prikazuje upozorenje i preporuku za pauzu. Evidencija ne blokira uplatu u stvarnoj kladionici.
 - Tab Kladionica nije ponuđen za prikaz na početnom ekranu. Možeš ga dodatno sakriti kroz postojeće PIN podešavanje tabova.
 - U Budžetu je izbor kategorija za grafikon skupljen; dodirni „Izaberi kategorije za grafikon“ da otvoriš ili zatvoriš čekboksove.
+
+Kladionica je preuređena u kontrolnu tablu bez sportskih kategorija. Prikazuje početni budžet, ukupne uplate/isplate, trenutni saldo, bilans izabranog perioda i linijski grafikon kretanja salda. Početni budžet, limiti i ciljevi mogu se podesiti u sklopljenom odeljku; poslednje stavke mogu da se menjaju ili brišu.
