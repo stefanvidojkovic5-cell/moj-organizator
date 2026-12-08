@@ -1,0 +1,12 @@
+MOJ ORGANIZATOR – NOVA VERZIJA
+
+Sadržaj foldera:
+- index.html: aplikacija
+- manifest.webmanifest i sw.js: instalacija kao PWA i rad van mreže
+- motivacione-poruke-365.json: komplet poruke
+- icon-192.png i icon-512.png: ikonice iz tvoje slike
+
+Pokretanje: raspakuj sve fajlove u isti folder i otvori index.html.
+Podaci se čuvaju lokalno u pregledaču. Za instalaciju PWA i pouzdan offline rad aplikacija mora biti otvorena preko HTTPS adrese ili lokalnog servera; otvaranje direktno kao file:// ima ograničenja pregledača.
+
+Reset svih podataka nalazi se u Podešavanjima. Zahteva prethodno uključen PIN aplikacije i briše sve podatke aplikacije sa ovog pregledača. Napravi rezervnu kopiju pre resetovanja ako želiš da sačuvaš podatke.
