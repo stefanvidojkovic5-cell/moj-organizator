@@ -11,3 +11,4 @@ Zaglavlje sa ikonicom ostaje pri vrhu dok skroluješ. Na početnom ekranu može�
 
 Reset svih podataka nalazi se u Podešavanjima. Zahteva prethodno uključen PIN aplikacije i briše sve podatke aplikacije sa ovog pregledača. Napravi rezervnu kopiju pre resetovanja ako želiš da sačuvaš podatke.
 
+Pojedinačni troškovi sada imaju dugmad za izmenu (olovka) i brisanje (×) u nedavnim stavkama, mesečnoj istoriji i pregledu svih stavki. Brisanje traži potvrdu. Izmena čuva isti zapis i preračunava stanje računa.
