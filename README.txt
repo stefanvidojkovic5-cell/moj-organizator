@@ -39,3 +39,17 @@ Dodatna unapređenja:
 - Budžet → Pregled po datumima sada ima izbor kalendara ili liste. Prikazuje dan u nedelji, zbir prihoda, troškova i razliku; izbor datuma otvara detaljne stavke tog dana.
 - Kladionica ima isti izbor kalendara/liste, dnevne uplate, isplate, neto rezultat i prikaz ostvarenja targeta. Dnevni target se ispunjava kada su isplate umanjene za uplate tog dana jednake ili veće od targeta. Dnevni limit uplata je uklonjen; mesečni limit ostaje.
 - Grafikon salda prikazuje označene vrednosti i skalu koja počinje od nule.
+
+Ispravke nakon prethodne verzije:
+- Podešavanje početnog ekrana ponovo prikazuje sve opcije. Ako je vezani tab sakriven, kartica ostaje skrivena dok se tab ne otključa PIN-om.
+- Posle osvežavanja aplikacija uvek otvara Početni ekran.
+- Kalendar Budžeta i Kladionice koristi svih sedam kolona širine telefona; iznosi u ćelijama su skraćeni radi čitljivosti, dok lista i detalji prikazuju pune iznose.
+- Kružni grafikon Budžeta na uskom ekranu prikazuje grafikon iznad legende, bez prelivanja u stranu.
+- Grafikon salda ima klizač i dugmad za zumiranje/udaljavanje, kao i dugme „Uklopi“ koje automatski prilagođava prikaz širini uređaja.
+
+Popravke po poslednjem pregledu:
+- Opcije Početnog ekrana ponovo su prikazane. Kartica vezana za tab sakriven PIN-om može se pripremiti, a njeno pojavljivanje ostaje blokirano dok tab ne otključaš PIN-om. Dodata je i direktna prečica do PIN podešavanja.
+- Osvežavanje uvek vraća aplikaciju na Početni ekran.
+- Mesečni kalendari Budžeta i Kladionice prilagođavaju se širini telefona; u kalendarskim ćelijama iznosi su skraćeni, a lista i detalji prikazuju pune iznose.
+- Kružni grafikon Budžeta na telefonu slaže grafikon i legendu vertikalno da ne izlaze van kartice.
+- Grafikon salda ima kontrolu za zumiranje/udaljavanje i automatsko uklapanje u širinu uređaja.
