@@ -55,3 +55,5 @@ Popravke po poslednjem pregledu:
 - Grafikon salda ima kontrolu za zumiranje/udaljavanje i automatsko uklapanje u širinu uređaja.
 
 Pokretanje aplikacije je dodatno osigurano: početni HTML, završna inicijalizacija i browser `pageshow` događaj svi vraćaju aplikaciju na Početnu. Service worker keš je obnovljen da bi uređaji preuzeli ovu izmenu.
+
+Ispravka početnog pregleda: nakon učitavanja DOM-a i pri `pageshow` događaju aplikacija ponovo iscrta Početnu, uključujući kartice unutar „Tvoj pregled“. Ovo pokretanje je odvojeno od ostalih početnih prikaza, pa njihova greška ne bi trebalo da ostavi pregled prazan.
