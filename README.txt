@@ -28,8 +28,14 @@ Budžet sada nudi izbor stubičastog ili kružnog grafikona u pregledu kategorij
 
 Nova verzija:
 - Novi tab „Kladionica“ vodi evidenciju uplata i isplata, sa dnevnim i mesečnim filtrima, pregledom/netom, grafikonom i izmenom ili brisanjem zapisa.
-- U Podešavanjima taba Kladionica možeš podesiti dnevne/mesečne limite uplata i ciljeve isplate. Kada uplata dostigne ili pređe limit, aplikacija prikazuje upozorenje i preporuku za pauzu. Evidencija ne blokira uplatu u stvarnoj kladionici.
+- U Podešavanjima taba Kladionica možeš podesiti mesečni limit uplata i dnevne/mesečne neto targete isplate. Kada uplata dostigne ili pređe limit, aplikacija prikazuje upozorenje i preporuku za pauzu. Evidencija ne blokira uplatu u stvarnoj kladionici.
 - Tab Kladionica nije ponuđen za prikaz na početnom ekranu. Možeš ga dodatno sakriti kroz postojeće PIN podešavanje tabova.
 - U Budžetu je izbor kategorija za grafikon skupljen; dodirni „Izaberi kategorije za grafikon“ da otvoriš ili zatvoriš čekboksove.
 
 Kladionica je preuređena u kontrolnu tablu bez sportskih kategorija. Prikazuje početni budžet, ukupne uplate/isplate, trenutni saldo, bilans izabranog perioda i linijski grafikon kretanja salda. Početni budžet, limiti i ciljevi mogu se podesiti u sklopljenom odeljku; poslednje stavke mogu da se menjaju ili brišu.
+
+Dodatna unapređenja:
+- Početni ekran prikazuje samo zbir završenih zadataka i navika; uklonjena je lista današnjih zadataka i gornji brojač. Zbir postaje nežno zelen kada su sve današnje stavke završene. Buduće navike se ne računaju u današnji zbir.
+- Budžet → Pregled po datumima sada ima izbor kalendara ili liste. Prikazuje dan u nedelji, zbir prihoda, troškova i razliku; izbor datuma otvara detaljne stavke tog dana.
+- Kladionica ima isti izbor kalendara/liste, dnevne uplate, isplate, neto rezultat i prikaz ostvarenja targeta. Dnevni target se ispunjava kada su isplate umanjene za uplate tog dana jednake ili veće od targeta. Dnevni limit uplata je uklonjen; mesečni limit ostaje.
+- Grafikon salda prikazuje označene vrednosti i skalu koja počinje od nule.
