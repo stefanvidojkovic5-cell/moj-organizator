@@ -53,3 +53,5 @@ Popravke po poslednjem pregledu:
 - Mesečni kalendari Budžeta i Kladionice prilagođavaju se širini telefona; u kalendarskim ćelijama iznosi su skraćeni, a lista i detalji prikazuju pune iznose.
 - Kružni grafikon Budžeta na telefonu slaže grafikon i legendu vertikalno da ne izlaze van kartice.
 - Grafikon salda ima kontrolu za zumiranje/udaljavanje i automatsko uklapanje u širinu uređaja.
+
+Pokretanje aplikacije je dodatno osigurano: početni HTML, završna inicijalizacija i browser `pageshow` događaj svi vraćaju aplikaciju na Početnu. Service worker keš je obnovljen da bi uređaji preuzeli ovu izmenu.
