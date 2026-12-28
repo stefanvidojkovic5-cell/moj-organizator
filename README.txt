@@ -55,3 +55,5 @@ Ispravka početnog pregleda: nakon učitavanja DOM-a i pri `pageshow` događaju 
 
 
 Uklonjena funkcija Kladionica. Pri prvom učitavanju ove verzije brišu se samo njeni ranije sačuvani podaci; ostali podaci aplikacije ostaju sačuvani.
+
+Nedeljni pregled je dodat na Početni ekran. Prikazuje zbir završenih zadataka i navika, smene po danima, kao i dnevne i nedeljne prihode, troškove i razliku. Strelicama možeš pregledati prethodnu i narednu nedelju, a karticu uključiti ili isključiti u „Prilagodi početni ekran“.
