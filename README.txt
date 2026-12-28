@@ -57,3 +57,5 @@ Ispravka početnog pregleda: nakon učitavanja DOM-a i pri `pageshow` događaju 
 Uklonjena funkcija Kladionica. Pri prvom učitavanju ove verzije brišu se samo njeni ranije sačuvani podaci; ostali podaci aplikacije ostaju sačuvani.
 
 Nedeljni pregled je dodat na Početni ekran. Prikazuje zbir završenih zadataka i navika, smene po danima, kao i dnevne i nedeljne prihode, troškove i razliku. Strelicama možeš pregledati prethodnu i narednu nedelju, a karticu uključiti ili isključiti u „Prilagodi početni ekran“.
+
+Podsetnici: dozvoli obaveštenja u pregledaču/Android aplikaciji. U browser PWA verziji podsetnik se proverava dok je aplikacija otvorena ili ponovo otvorena; pouzdane obaveštenja kada je aplikacija zatvorena zahtevaju push servis na serveru. Preko HTTPS-a otvori „Bitni datumi“ → „Uključi podsetnike“ i potvrdi sistemski zahtev. Ako je dozvola ranije blokirana, promeni je u podešavanjima sajta/pregledača.
