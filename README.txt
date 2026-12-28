@@ -61,3 +61,5 @@ Nedeljni pregled je dodat na Početni ekran. Prikazuje zbir završenih zadataka 
 Podsetnici: dozvoli obaveštenja u pregledaču/Android aplikaciji. U browser PWA verziji podsetnik se proverava dok je aplikacija otvorena ili ponovo otvorena; pouzdane obaveštenja kada je aplikacija zatvorena zahtevaju push servis na serveru. Preko HTTPS-a otvori „Bitni datumi“ → „Uključi podsetnike“ i potvrdi sistemski zahtev. Ako je dozvola ranije blokirana, promeni je u podešavanjima sajta/pregledača.
 
 Budžet ima opcionu kratku navigaciju „Pregled / Kategorije / Istorija / Planovi“ ispod brzog unosa. Možeš je isključiti u Podešavanjima → Brzi meni u Budžetu. Postojeći padajući izbor oblasti ostaje dostupan; u Istoriji biraš između liste stavki i pregleda po datumima.
+
+Budžet ima veći raspoloživi iznos, račune i rezervisane planove na vrhu, brze trošak/prihod/transfer radnje, mesečni zbir i tri poslednje stavke. Podešavanja računa, kategorija i reset su sklopljeni pod „Upravljanje budžetom“. Donja navigacija na telefonu može da sadrži do pet tabova; redosled se bira u Podešavanjima po pozicijama.
