@@ -72,3 +72,9 @@ Vizuelno osveženje: Početna i svi tabovi osim Budžeta imaju topliju krem poza
 
 
 Na tabovima Zadaci, Ciljevi, Navike i Bitni datumi najpre se prikazuje pregled. Dugme za dodavanje otvara sklopljeni obrazac, a slanje unosa zatvara obrazac. Zadaci prikazuju dnevni napredak, a ciljevi procenat napretka u kružnom prikazu.
+
+
+Pregled pre unosa: u Zadacima, Ciljevima, Navikama, Bitnim datumima, Kupovini, Beleškama, Željama/Putovanjima i Zajedno najpre se vide postojeći podaci; dugme ispod otvara obrazac za novi unos. Bitni datumi su redom prikazani kao kalendar, predstojeći događaji i podsetnici. U Kupovini se kategorije (Namirnice, Dom, Ostalo) mogu dodavati, preimenovati i brisati; pri brisanju kategorije stavke se čuvaju i prebacuju u preostalu kategoriju.
+
+
+Pregled pre unosa je sada primenjen i na Kupovinu, Beleške, Želje/Putovanja i Zajedno. U Kupovini se stavke grupišu po prilagodljivim kategorijama Namirnice, Dom i Ostalo; kategorije se dodaju, preimenuju ili brišu, a stavke se pri brisanju premeštaju u preostalu kategoriju. Bitni datumi prikazuju kalendar, predstojeće događaje, zatim podsetnike i sklopljeni obrazac za unos.
