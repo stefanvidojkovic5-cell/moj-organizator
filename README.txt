@@ -63,3 +63,6 @@ Podsetnici: dozvoli obaveštenja u pregledaču/Android aplikaciji. U browser PWA
 Budžet ima opcionu kratku navigaciju „Pregled / Kategorije / Istorija / Planovi“ ispod brzog unosa. Možeš je isključiti u Podešavanjima → Brzi meni u Budžetu. Postojeći padajući izbor oblasti ostaje dostupan; u Istoriji biraš između liste stavki i pregleda po datumima.
 
 Budžet ima veći raspoloživi iznos, račune i rezervisane planove na vrhu, brze trošak/prihod/transfer radnje, mesečni zbir i tri poslednje stavke. Podešavanja računa, kategorija i reset su sklopljeni pod „Upravljanje budžetom“. Donja navigacija na telefonu može da sadrži do pet tabova; redosled se bira u Podešavanjima po pozicijama.
+
+
+Valute u Budžetu: pri unosu troška, prihoda, planiranog troška, štednje i početnog stanja možeš izabrati RSD ili EUR (RSD je podrazumevan). Podaci se čuvaju preračunati u RSD, pa se ukupni iznosi računaju zajedno. Prekidačem „Prikaz“ na vrhu Budžeta biraš da li će se iznosi prikazivati u RSD ili EUR. Kurs menjaš u Budžet → Upravljanje budžetom; početna vrednost je 117,5 RSD za 1 EUR.
