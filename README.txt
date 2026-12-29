@@ -66,3 +66,6 @@ Budžet ima veći raspoloživi iznos, račune i rezervisane planove na vrhu, brz
 
 
 Valute u Budžetu: pri unosu troška, prihoda, planiranog troška, štednje i početnog stanja možeš izabrati RSD ili EUR (RSD je podrazumevan). Podaci se čuvaju preračunati u RSD, pa se ukupni iznosi računaju zajedno. Prekidačem „Prikaz“ na vrhu Budžeta biraš da li će se iznosi prikazivati u RSD ili EUR. Kurs menjaš u Budžet → Upravljanje budžetom; početna vrednost je 117,5 RSD za 1 EUR.
+
+
+Vizuelno osveženje: Početna i svi tabovi osim Budžeta imaju topliju krem pozadinu, mint i breskvaste akcente, mekše kartice i jasniju hijerarhiju. Poruke dana imaju posebno istaknutu pozadinu. Izmene su vizuelne i čuvaju postojeće funkcije i podatke. Tamna tema ostaje podržana.
