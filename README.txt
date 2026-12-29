@@ -69,3 +69,6 @@ Valute u Budžetu: pri unosu troška, prihoda, planiranog troška, štednje i po
 
 
 Vizuelno osveženje: Početna i svi tabovi osim Budžeta imaju topliju krem pozadinu, mint i breskvaste akcente, mekše kartice i jasniju hijerarhiju. Poruke dana imaju posebno istaknutu pozadinu. Izmene su vizuelne i čuvaju postojeće funkcije i podatke. Tamna tema ostaje podržana.
+
+
+Na tabovima Zadaci, Ciljevi, Navike i Bitni datumi najpre se prikazuje pregled. Dugme za dodavanje otvara sklopljeni obrazac, a slanje unosa zatvara obrazac. Zadaci prikazuju dnevni napredak, a ciljevi procenat napretka u kružnom prikazu.
